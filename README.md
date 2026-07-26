@@ -2,18 +2,18 @@
 
 This project is created for the Zynxis Full Stack Internship.
 
-Tech Stack
+## Tech Stack
 
-Frontend
+### Frontend
 - Next.js
 
-Backend
+### Backend
 - Node.js
 - Express.js
 
-Database
+### Database
 - MongoDB
 
-Version Control
+### Version Control
 - Git
 - GitHub
